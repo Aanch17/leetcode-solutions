@@ -22,6 +22,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Aanch17/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aanch17/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Aanch17/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aanch17/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
@@ -126,4 +127,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aanch17/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aanch17/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
