@@ -8,6 +8,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Aanch17/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aanch17/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aanch17/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Aanch17/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Aanch17/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Aanch17/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aanch17/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aanch17/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/Aanch17/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 ## Sliding Window
 |  |
 | ------- |
