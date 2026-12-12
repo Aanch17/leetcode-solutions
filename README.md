@@ -13,6 +13,7 @@
 | [2301-match-substring-after-replacement](https://github.com/Aanch17/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Aanch17/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aanch17/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aanch17/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Aanch17/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
 |  |
@@ -50,6 +51,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Aanch17/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Aanch17/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aanch17/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aanch17/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
 | ------- |
@@ -92,6 +94,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aanch17/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aanch17/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Aanch17/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Binary Search
 |  |
@@ -130,6 +133,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Aanch17/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aanch17/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
