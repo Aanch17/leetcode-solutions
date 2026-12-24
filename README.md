@@ -62,6 +62,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Aanch17/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Aanch17/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aanch17/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Aanch17/leetcode-solutions/tree/master/3360-stone-removal-game) |
@@ -215,4 +216,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aanch17/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aanch17/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
